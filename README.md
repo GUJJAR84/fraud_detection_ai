@@ -5,7 +5,6 @@
 ![React](https://img.shields.io/badge/React-18-blue)
 ![XGBoost](https://img.shields.io/badge/XGBoost-ML-orange)
 
-**BCA UG_AI_GEN_154 Project**  
 **Team Tech Alpha**
 
 ## 📋 Table of Contents
@@ -322,17 +321,12 @@ GET /api/model-info
 
 **Team Name:** Tech Alpha
 
-1. **Khushi** (Team Lead)  
-   ID: 2103559  
+1. **Preet Kumar**    
+   Email: preetchechi100@gmail.com
+   
+3. **Khushi**  
    Email: khushi892006@gmail.com
 
-2. **Esther Nketia**  
-   ID: 2103895  
-   Email: esten7115@gmail.com
-
-3. **Saumya Dubey**  
-   ID: 2103743  
-   Email: dubeysaumya58@gmail.com
 
 ## 📚 References
 
@@ -376,7 +370,7 @@ GET /api/model-info
 
 ## 📄 License
 
-This project is created for educational purposes as part of BCA UG_AI_GEN_154 course.
+This project is created for educational purposes .
 
 ---
 
